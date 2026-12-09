@@ -681,4 +681,5 @@
     <string name="changelog">変更履歴</string>
     <!-- PocketBse Sync -->
     <!-- Show & Hide Balance -->
+    <string name="total_balance">口座残高合計</string>
 </resources>
