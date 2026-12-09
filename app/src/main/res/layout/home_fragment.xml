@@ -51,6 +51,30 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical">
 
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/total_balance"
+                            android:textColor="?android:attr/textColorSecondary"
+                            android:textSize="14sp" />
+
+                        <com.money.manager.ex.view.RobotoTextView
+                            android:id="@+id/textViewTotalAccounts"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="—"
+                            android:textColor="?android:attr/textColorPrimary"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
                     <com.money.manager.ex.view.RobotoTextView
                         android:id="@+id/textViewItem"
                         style="?attr/headerTextViewStyle"
@@ -59,7 +83,7 @@
                         android:gravity="center_vertical"
                         android:paddingLeft="10dp"
                         android:text="@string/accounts"
-                        android:visibility="gone"
+                        android:visibility="visible"
                         android:paddingStart="10dp" />
 
                     <View
@@ -93,26 +117,7 @@
                             android:visibility="visible"/>
                     </FrameLayout>
 
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:visibility="gone">
 
-                        <com.money.manager.ex.view.RobotoTextView
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:text="@string/summary"
-                            android:textStyle="bold"/>
-
-                        <com.money.manager.ex.view.RobotoTextView
-                            android:id="@+id/textViewTotalAccounts"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_gravity="end"
-                            android:textStyle="bold"/>
-                    </LinearLayout>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
@@ -158,10 +163,10 @@
             android:layout_marginLeft="16dp"
             android:layout_marginRight="16dp"
             android:layout_marginBottom="@dimen/fab_margin_bottom_home_fragment"
-            android:contentDescription="TODO"
+            android:contentDescription="@string/add_transaction"
             android:src="@drawable/ic_action_add_dark"
             app:backgroundTint="@color/md_accent"
-            app:rippleColor="@color/md_primary_dark" />
+            app:rippleColor="@color/md_primary_dark"
             android:layout_marginEnd="16dp"
             android:layout_marginStart="16dp" />
     </FrameLayout>
